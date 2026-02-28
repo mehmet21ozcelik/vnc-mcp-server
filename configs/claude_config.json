@@ -1,0 +1,20 @@
+{
+    "mcpServers": {
+        "vnc-controller": {
+            "command": "node",
+            "args": [
+                "/home/volkan/Source/my/vnc-mcp-server/dist/index.js"
+            ],
+            "env": {
+                "VNC_HOST": "localhost",
+                "VNC_PORT": "5901",
+                "VNC_PASSWORD": "vncpass",
+                "LINUX_DENIED_COMMANDS": "rm -rf,mkfs",
+                "SSH_PORT": "2222",
+                "SSH_USER": "root",
+                "SSH_PASSWORD": "vncpass"
+            },
+            "disabled": false
+        }
+    }
+}

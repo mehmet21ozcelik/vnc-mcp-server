@@ -1,0 +1,99 @@
+############################
+# Node.js
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+############################
+# Build / Dist
+############################
+dist/
+build/
+out/
+.tmp/
+.cache/
+
+############################
+# TypeScript
+############################
+*.tsbuildinfo
+
+############################
+# Environment variables
+############################
+.env
+.env.*
+!.env.example
+
+############################
+# Logs
+############################
+logs/
+*.log
+
+############################
+# OS / Editor
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# IDEs
+############################
+.idea/
+.vscode/
+*.iml
+
+############################
+# Testing / Coverage
+############################
+coverage/
+.nyc_output/
+.jest/
+playwright-report/
+test-results/
+
+############################
+# MCP / AI Agent Specific
+############################
+.agent/
+agents/
+mcp-cache/
+mcp-runtime/
+mcp-logs/
+
+############################
+# Runtime / Temp
+############################
+tmp/
+temp/
+runtime/
+
+############################
+# Docker
+############################
+.dockerignore
+docker-compose.override.yml
+
+############################
+# Package manager locks (GENEL KURAL)
+# Sadece KULLANDIĞINI bırak, diğerlerini ignore et
+############################
+# Eğer npm kullanıyorsan YORUMU AÇ:
+# package-lock.json
+
+# Eğer yarn kullanıyorsan:
+yarn.lock
+
+# Eğer pnpm kullanıyorsan:
+pnpm-lock.yaml
+
+############################
+# Misc
+############################
+*.swp
+*.swo

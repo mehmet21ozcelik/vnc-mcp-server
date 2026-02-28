@@ -1,0 +1,14 @@
+{
+    "name": "VNC-Controller",
+    "type": "command",
+    "command": "node /home/volkan/Source/my/vnc-mcp-server/dist/index.js",
+    "env": {
+        "VNC_HOST": "localhost",
+        "VNC_PORT": "5901",
+        "VNC_PASSWORD": "vncpass",
+        "SSH_PORT": "2222",
+        "SSH_USER": "root",
+        "SSH_PASSWORD": "vncpass"
+    },
+    "description": "Premium VNC + SSH Hybrid Controller for Cursor AI"
+}
